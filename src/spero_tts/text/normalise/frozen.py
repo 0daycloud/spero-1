@@ -39,6 +39,11 @@ except ImportError:  # Python 3.10
     import sre_constants as _C  # type: ignore[no-redef]
     import sre_parse as _parser  # type: ignore[no-redef]
 
+_REPEAT_OPS = tuple(
+    op for op in (_C.MAX_REPEAT, _C.MIN_REPEAT, getattr(_C, "POSSESSIVE_REPEAT", None)) if op is not None
+)
+_ATOMIC_GROUP = getattr(_C, "ATOMIC_GROUP", None)
+
 __all__ = [
     "PENDING",
     "PENDING_END",
@@ -262,13 +267,13 @@ def _requirement(op: Any, av: Any, flags: int) -> tuple[bool, bool, frozenset[st
         single = len(av) == 1 and av[0][0] is _C.LITERAL
         ch = chr(av[0][1]) if single else ""
         return digit, letter, frozenset({ch}) if single and not (ch.isalnum() or ch.isspace()) else frozenset()
-    if op in (_C.MAX_REPEAT, _C.MIN_REPEAT, _C.POSSESSIVE_REPEAT):
+    if op in _REPEAT_OPS:
         low, _high, sub = av
         return _requirements(sub, flags) if low >= 1 else none
     if op is _C.SUBPATTERN:
         _group, add, remove, sub = av
         return _requirements(sub, (flags | add) & ~remove)
-    if op is _C.ATOMIC_GROUP:
+    if _ATOMIC_GROUP is not None and op is _ATOMIC_GROUP:
         return _requirements(av, flags)
     if op is _C.BRANCH:
         alternatives = [_requirements(alt, flags) for alt in av[1]]
