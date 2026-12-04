@@ -1,0 +1,16 @@
+{
+  "version": "voice-levels-2",
+  "doc": "Fitted streaming leveller gains (level2 profile) for Spero-1 house voices.",
+  "voices": {
+    "spero-f1": {
+      "prior_db": 4.0,
+      "loudness_offset_db": -16.3,
+      "high_db": 15.0
+    },
+    "spero-m1": {
+      "prior_db": 2.0,
+      "loudness_offset_db": -16.8,
+      "high_db": 15.0
+    }
+  }
+}

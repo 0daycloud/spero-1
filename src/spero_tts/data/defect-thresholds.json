@@ -1,0 +1,164 @@
+{
+  "version": "provisional-2",
+  "status": "provisional",
+  "date": "2026-10-09",
+  "chosen_on": "Spero-1 D-sel acoustic, ASR, and CTC forced-alignment defect thresholds.",
+  "notes": [
+    "Hard flags indicate audible defects (skipped words, repetitions, dropouts, severe pauses, level jumps); soft flags indicate minor anomalies used for tie-breaking among clean takes."
+  ],
+  "params": {
+    "pause_min_s": 1.0,
+    "pause_source": "both",
+    "pause_punctuation_allowance_s": 0.3,
+    "pause_sentence_allowance_s": 0.7,
+    "window_s": 3.0,
+    "window_hop_s": 0.25,
+    "gated_min_s": 0.03,
+    "boundary_tolerance_s": 0.15,
+    "weight_skip": 1.0,
+    "weight_insert": 1.0,
+    "weight_substitute": 0.5,
+    "weight_verbatim": 0.5,
+    "missing_word_score": -4.0,
+    "weight_aligned_missing": 1.0,
+    "weight_unexplained_letter": 0.1,
+    "weight_dropout": 1.0,
+    "weight_clipping_per_ms": 0.05,
+    "low_probability": 0.4
+  },
+  "checks": {
+    "no_speech": {
+      "hard": 1,
+      "how": "D-sel no_speech defect threshold."
+    },
+    "cer": {
+      "soft": 0.05,
+      "hard": 0.2,
+      "how": "D-sel cer defect threshold."
+    },
+    "wer": {
+      "soft": 0.1,
+      "hard": 0.35,
+      "how": "D-sel wer defect threshold."
+    },
+    "skipped_words": {
+      "soft": 1,
+      "hard": 3,
+      "how": "D-sel skipped_words defect threshold."
+    },
+    "skip_run": {
+      "soft": 2,
+      "hard": 3,
+      "how": "D-sel skip_run defect threshold."
+    },
+    "inserted_words": {
+      "soft": 2,
+      "hard": 5,
+      "how": "D-sel inserted_words defect threshold."
+    },
+    "repeated_words": {
+      "soft": 1,
+      "hard": 2,
+      "how": "D-sel repeated_words defect threshold."
+    },
+    "verbatim_skipped_words": {
+      "soft": 1,
+      "hard": 3,
+      "how": "D-sel verbatim_skipped_words defect threshold."
+    },
+    "verbatim_repeated_words": {
+      "soft": 1,
+      "hard": 2,
+      "how": "D-sel verbatim_repeated_words defect threshold."
+    },
+    "aligned_missing_words": {
+      "soft": 1,
+      "hard": 3,
+      "how": "D-sel aligned_missing_words defect threshold."
+    },
+    "unexplained_speech": {
+      "soft": 6,
+      "hard": 12,
+      "how": "D-sel unexplained_speech defect threshold."
+    },
+    "first_word": {
+      "soft": 1,
+      "how": "D-sel first_word defect threshold."
+    },
+    "pause": {
+      "soft": 1.0,
+      "hard": 1.2,
+      "how": "D-sel pause defect threshold."
+    },
+    "pause_count": {
+      "soft": 1,
+      "hard": 3,
+      "how": "D-sel pause_count defect threshold."
+    },
+    "rate_slow": {
+      "soft": 0.126,
+      "hard": 0.18,
+      "how": "D-sel rate_slow defect threshold."
+    },
+    "rate_fast": {
+      "soft": 0.048,
+      "hard": 0.03,
+      "below": true,
+      "how": "D-sel rate_fast defect threshold."
+    },
+    "runaway_words": {
+      "soft": 2,
+      "hard": 4,
+      "how": "D-sel runaway_words defect threshold."
+    },
+    "runaway_speech": {
+      "soft": 1.5,
+      "hard": 3.0,
+      "how": "D-sel runaway_speech defect threshold."
+    },
+    "leading_silence": {
+      "soft": 0.75,
+      "hard": 2.0,
+      "how": "D-sel leading_silence defect threshold."
+    },
+    "trailing_silence": {
+      "soft": 1.5,
+      "hard": 5.0,
+      "how": "D-sel trailing_silence defect threshold."
+    },
+    "clipping": {
+      "soft": 0.001,
+      "hard": 0.01,
+      "how": "D-sel clipping defect threshold."
+    },
+    "dropouts": {
+      "soft": 1,
+      "hard": 3,
+      "how": "D-sel dropouts defect threshold."
+    },
+    "level_jump": {
+      "soft": 12.0,
+      "hard": 16.0,
+      "how": "D-sel level_jump defect threshold."
+    },
+    "whistle": {
+      "soft": 20.0,
+      "how": "D-sel whistle defect threshold."
+    },
+    "low_confidence": {
+      "soft": 0.7,
+      "below": true,
+      "how": "D-sel low_confidence defect threshold."
+    },
+    "opening_window": {
+      "soft": 0.5,
+      "below": true,
+      "how": "D-sel opening_window defect threshold."
+    },
+    "worst_window": {
+      "soft": 0.3,
+      "below": true,
+      "how": "D-sel worst_window defect threshold."
+    }
+  }
+}

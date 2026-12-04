@@ -1,0 +1,19 @@
+Spero-1 TTS
+Copyright 2026 PatientDesk AI
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Base model:
+  Qwen/Qwen3-TTS-12Hz-1.7B-Base (Alibaba Qwen), licensed under the Apache License, Version 2.0.
+
+Third-party software and data included in spero_tts:
+  - spero_tts/text/_whisper_english.py and spero_tts/data/english.json are adapted from
+    OpenAI Whisper (https://github.com/openai/whisper), Copyright (c) 2022 OpenAI,
+    licensed under the MIT License.
+  - spero_tts/audio/whistle.py is ported from Antalia-2 Mini (Apache-2.0).
+  - spero_tts/data/english-words.txt.gz is derived from the BSD web2 dictionary list
+    (Webster's Second International Dictionary, 1934, public domain).
+
+Optional default D-sel quality-gate models downloaded at runtime from Hugging Face:
+  - Systran/faster-whisper-large-v3 (MIT License)
+  - facebook/wav2vec2-large-960h-lv60-self (Apache-2.0)

@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "spero-tts"
+version = "1.0.0"
+description = "Spero-1: Apache-2.0 English text-to-speech with lossless BF16 Triton decode, D-sel defect gate, and Zero-MOS prosody reranking"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [
+  { name = "Sezgin Saygili" },
+  { name = "PatientDesk AI" },
+]
+keywords = ["tts", "text-to-speech", "speech-synthesis", "triton", "streaming", "qwen3-tts", "apache-2.0"]
+dependencies = [
+  "faster-whisper>=1.1.0",
+  "huggingface-hub>=0.28.0",
+  "jiwer>=3.0.0",
+  "numpy>=1.26.0",
+  "orjson>=3.10.0",
+  "pydantic>=2.9.0",
+  "pyloudnorm>=0.1.1",
+  "pyworld-prebuilt>=0.3.5",
+  "qwen-tts",
+  "safetensors>=0.4.5",
+  "scipy>=1.12.0",
+  "soundfile>=0.12.1",
+  "torch>=2.5.0",
+  "transformers>=4.48.0",
+]
+
+[project.optional-dependencies]
+server = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.32.0",
+]
+dev = [
+  "httpx>=0.27.0",
+  "pytest>=8.3.0",
+  "ruff>=0.8.0",
+]
+
+[project.urls]
+Homepage = "https://spero.audio"
+Repository = "https://github.com/0daycloud/spero-1"
+Weights = "https://huggingface.co/cloud0day3/spero-1"
+
+[project.scripts]
+spero-tts = "spero_tts.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/spero_tts"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

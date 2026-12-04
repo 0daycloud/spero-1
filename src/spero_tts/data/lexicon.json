@@ -1,0 +1,4133 @@
+{
+  "version": "lexicon-v1",
+  "about": "Readings for the Spero-1 US English written-to-spoken text normaliser.",
+  "acronyms": [
+    {
+      "written": "FBI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "YMCA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "QWERTY",
+      "say": "word",
+      "note": "the keyboard layout",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HUD",
+      "say": "word",
+      "note": "the Department of Housing and Urban Development",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "YWCA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CIA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NSA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "USA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UK",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "EU",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UN",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CEO",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CFO",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CTO",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "COO",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HR",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PR",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "VP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "RN",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ER",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ICU",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DNA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "RNA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HIV",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CDC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FDA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "EPA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IRS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DMV",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NFL",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NBA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MLB",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NHL",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ESPN",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CNN",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "BBC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NPR",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PBS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HBO",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ATM",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "USB",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HDMI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PDF",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "URL",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "API",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SDK",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CPU",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GPU",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SSD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HTML",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CSS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HTTP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HTTPS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "XML",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AWS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GCP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IBM",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "BMW",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GM",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UPS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "USPS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DHL",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IRA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ETA",
+      "say": "letters",
+      "alternatives": [
+        "eta"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DIY",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "RSVP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "TBD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "TBA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FYI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "BTW",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OMG",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "TV",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GPS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SUV",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "RV",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "LED",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "LCD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "VPN",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ISP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NYC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "LA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SF",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NYU",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UCLA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MIT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "USC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GOP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "TSA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FAA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NTSB",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SEC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FTC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FCC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DOJ",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DOD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "VA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MBA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GPA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SAT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PSA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PTA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CPR",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "EMT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MRI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ADHD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PTSD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OCD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "BMI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UV",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AQI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "EV",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AWD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "KPI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ROI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CRM",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ERP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HQ",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ETF",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IPO",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GDP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CPI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "APR",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "APY",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "QR",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NFC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NFT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "VR",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AR",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UX",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OTP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SMS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MMS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DM",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UPC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SKU",
+      "say": "letters",
+      "alternatives": [
+        "skew"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PO",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ID",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ET",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "EST",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "EDT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CST",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CDT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MST",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MDT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PST",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PDT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UTC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GMT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AM",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PM",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "BC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "BCE",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CE",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "LLC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PTO",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IOU",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DUI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DWI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "EKG",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ECG",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OB",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ENT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "BLT",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PB",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MVP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "RBI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ERA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DVD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MP",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CBS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NBC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ABC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MSNBC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CNBC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "WNBA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MLS",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PGA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NCAA",
+      "say": "letters",
+      "alternatives": [
+        "N C double A"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AARP",
+      "say": "letters",
+      "alternatives": [
+        "A A R P"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NAACP",
+      "say": "letters",
+      "alternatives": [
+        "N double A C P"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AAA",
+      "say": "triple A",
+      "note": "the motor club and the credit grade; letters are rare (2026-11-20, the examination's lexicon audit)",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ASAP",
+      "say": "letters",
+      "alternatives": [
+        "ay-sap"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FAQ",
+      "say": "letters",
+      "alternatives": [
+        "fack"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SQL",
+      "say": "letters",
+      "alternatives": [
+        "sequel"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "TBH",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ESL",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IDK",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "LOL",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CSV",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GB",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MB",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "KB",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "TB",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "RPM",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MPH",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MPG",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PSI",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "WWE",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UFC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NYPD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "LAPD",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IMDB",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "LGBTQ",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SPF",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NASA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NATO",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UNICEF",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "UNESCO",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OPEC",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FEMA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AIDS",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "LASER",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "RADAR",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NASDAQ",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GIF",
+      "say": "word",
+      "alternatives": [
+        "jif"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "JPEG",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PIN",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "RAM",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ROM",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ZIP",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SIM",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "LAN",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "WAN",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CAD",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "COVID",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ASCII",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SWAT",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DARPA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NOAA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "CAPTCHA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "YAML",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "JSON",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NAFTA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OSHA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "HIPAA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FAFSA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AMBER",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MERS",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SARS",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "POTUS",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SCOTUS",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FLOTUS",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NIMBY",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "YOLO",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FOMO",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "FIFA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NASCAR",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GEICO",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OLED",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "WASP",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DOS",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SCUBA",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ICE",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IKEA",
+      "say": "word",
+      "alternatives": [
+        "eye-KEE-uh"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "VIN",
+      "say": "word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "WHO",
+      "say": "letters",
+      "after": [
+        "the"
+      ],
+      "note": "the World Health Organization; only after 'the', so the pronoun in shouted text stays",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OR",
+      "say": "letters",
+      "after": [
+        "the",
+        "an"
+      ],
+      "note": "operating room; only after an article",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IT",
+      "say": "letters",
+      "note": "information technology; an emphasised 'it' would be read as letters, see docs/normaliser.md §4",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "US",
+      "say": "letters",
+      "note": "the United States; an emphasised 'us' would be read as letters, see docs/normaliser.md §4",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OK",
+      "say": "okay",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "COPD",
+      "say": "letters",
+      "note": "chronic obstructive pulmonary disease",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "OBGYN",
+      "say": "O B G Y N",
+      "note": "obstetrics and gynecology",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "USDA",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "USAF",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "EEOC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IEEE",
+      "say": "I triple E",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ACLU",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ROTC",
+      "say": "letters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DOE",
+      "say": "letters",
+      "after": [
+        "the",
+        "a",
+        "federal",
+        "us",
+        "state",
+        "energy"
+      ],
+      "note": "the Department of Energy; only where the text shows the agency",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "BET",
+      "say": "letters",
+      "after": [
+        "the",
+        "on",
+        "watch",
+        "aired",
+        "to",
+        "from"
+      ],
+      "note": "the television network; only where the text shows it",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "DOT",
+      "say": "letters",
+      "after": [
+        "the",
+        "a",
+        "state",
+        "federal",
+        "us",
+        "county",
+        "city",
+        "local"
+      ],
+      "note": "a Department of Transportation; only where the text shows the agency",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ADD",
+      "say": "letters",
+      "after": [
+        "his",
+        "her",
+        "their",
+        "my",
+        "your",
+        "our",
+        "the",
+        "an",
+        "with",
+        "of",
+        "adult",
+        "childhood",
+        "untreated",
+        "has",
+        "had",
+        "have",
+        "for"
+      ],
+      "note": "attention deficit disorder; only where the text shows the condition, not the button word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "COD",
+      "say": "letters",
+      "after": [
+        "pay",
+        "paid",
+        "ship",
+        "shipped",
+        "send",
+        "sent",
+        "by",
+        "via",
+        "accept",
+        "accepts",
+        "accepted",
+        "cash",
+        "or"
+      ],
+      "note": "cash on delivery; only where the text shows payment",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NVIDIA",
+      "say": "Nvidia",
+      "note": "semiconductor company; pronounced as a word, not spelled",
+      "reviewed_by_native": false
+    }
+  ],
+  "phrases": [
+    {
+      "written": "ACE inhibitors",
+      "say": "ace inhibitors",
+      "note": "US clinicians say 'ace' (2026-11-20, the examination's lexicon audit)",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ACE inhibitor",
+      "say": "ace inhibitor",
+      "note": "US clinicians say 'ace' (2026-11-20, the examination's lexicon audit)",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "y/y",
+      "say": "year over year",
+      "note": "2026-11-20",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "m/m",
+      "say": "month over month",
+      "note": "2026-11-20",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "q/q",
+      "say": "quarter over quarter",
+      "note": "2026-11-20",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "24/7",
+      "say": "twenty-four seven",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "9/11",
+      "say": "nine eleven",
+      "note": "the 2001 attacks; a date written 9/11 in a date context reads the same way",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "C++",
+      "say": "C plus plus",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mc²",
+      "say": "m c squared",
+      "note": "E = mc²",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mc2",
+      "say": "m c squared",
+      "note": "E = mc2",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "C#",
+      "say": "C sharp",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "F#",
+      "say": "F sharp",
+      "reviewed_by_native": false
+    },
+    {
+      "written": ".NET",
+      "say": "dot net",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Node.js",
+      "say": "Node J S",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "AT&T",
+      "say": "A T and T",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "R&D",
+      "say": "R and D",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Q&A",
+      "say": "Q and A",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "B&B",
+      "say": "B and B",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "P&L",
+      "say": "P and L",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "M&A",
+      "say": "M and A",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "H&M",
+      "say": "H and M",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "M&M's",
+      "say": "M and M's",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "and/or",
+      "say": "and or",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "w/o",
+      "say": "without",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "w/",
+      "say": "with",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "b/c",
+      "say": "because",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "c/o",
+      "say": "care of",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "N/A",
+      "say": "N A",
+      "alternatives": [
+        "not applicable"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "401(k)",
+      "say": "four oh one K",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Porsche 911",
+      "say": "Porsche nine eleven",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "7-Eleven",
+      "say": "Seven-Eleven",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Wi-Fi",
+      "say": "Wi-Fi",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "007",
+      "say": "double oh seven",
+      "note": "James Bond, only with a cue of the films in the sentence (words.phrases, 2026-11-20, the lexicon audit); other numbers with leading zeros are read digit by digit",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "50/50",
+      "say": "fifty-fifty",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "50-50",
+      "say": "fifty-fifty",
+      "note": "an even split; other equal pairs are scores or ranges",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "20/20",
+      "say": "twenty-twenty",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "49ers",
+      "say": "Forty-Niners",
+      "note": "the San Francisco team",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "76ers",
+      "say": "Seventy-Sixers",
+      "note": "the Philadelphia team",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Disney+",
+      "say": "Disney Plus",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Apple TV+",
+      "say": "Apple T V Plus",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Google+",
+      "say": "Google Plus",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "iOS",
+      "say": "I O S",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "macOS",
+      "say": "mac O S",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "iPadOS",
+      "say": "iPad O S",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PhD",
+      "say": "P H D",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ph.D.",
+      "say": "P H D",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "IoT",
+      "say": "I O T",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SaaS",
+      "say": "SaaS",
+      "alternatives": [
+        "sass"
+      ],
+      "note": "said as a word",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GitHub",
+      "say": "GitHub",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "YouTube",
+      "say": "YouTube",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "et al.",
+      "say": "et al",
+      "reviewed_by_native": false
+    }
+  ],
+  "terms": [
+    {
+      "written": "LaTeX",
+      "say": "Lay-tek",
+      "alternatives": [
+        "Lah-tek"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "nginx",
+      "say": "engine X",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Xiaomi",
+      "say": "Shao-mee",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Huawei",
+      "say": "Wah-way",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Hyundai",
+      "say": "Hun-day",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Arkansas",
+      "say": "Ar-kan-saw",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Worcestershire",
+      "say": "Wuss-ter-sher",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "quinoa",
+      "say": "keen-wah",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "façade",
+      "say": "fuh-sahd",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "genre",
+      "say": "zhahn-ruh",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Nguyen",
+      "say": "Win",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Joaquin",
+      "say": "Wah-keen",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Siobhan",
+      "say": "Shi-vawn",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Saoirse",
+      "say": "Sur-shuh",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Yosemite",
+      "say": "Yo-sem-it-ee",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Des Moines",
+      "say": "Duh Moyn",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Boise",
+      "say": "Boy-see",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Spokane",
+      "say": "Spo-kan",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Willamette",
+      "say": "Wil-am-it",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "chipotle",
+      "say": "chi-poat-lay",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Hermès",
+      "say": "Air-mez",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "gyro",
+      "say": "yee-roh",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kubectl",
+      "say": "cube control",
+      "alternatives": [
+        "cube C T L"
+      ],
+      "reviewed_by_native": false
+    }
+  ],
+  "titles": [
+    {
+      "written": "Dr",
+      "say": "Doctor",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Mr",
+      "say": "Mister",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Mrs",
+      "say": "Missus",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Prof",
+      "say": "Professor",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "St",
+      "say": "Saint",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Mt",
+      "say": "Mount",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ft",
+      "say": "Fort",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Gen",
+      "say": "General",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Gov",
+      "say": "Governor",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Sen",
+      "say": "Senator",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Rep",
+      "say": "Representative",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Capt",
+      "say": "Captain",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Lt",
+      "say": "Lieutenant",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Sgt",
+      "say": "Sergeant",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Col",
+      "say": "Colonel",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Rev",
+      "say": "Reverend",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Pres",
+      "say": "President",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Supt",
+      "say": "Superintendent",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Fr",
+      "say": "Father",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Pt",
+      "say": "Point",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ms",
+      "say": "Miz",
+      "reviewed_by_native": false
+    }
+  ],
+  "street_types": [
+    {
+      "written": "St",
+      "say": "Street",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ave",
+      "say": "Avenue",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Blvd",
+      "say": "Boulevard",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Rd",
+      "say": "Road",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Dr",
+      "say": "Drive",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ln",
+      "say": "Lane",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ct",
+      "say": "Court",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Pl",
+      "say": "Place",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Pkwy",
+      "say": "Parkway",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Hwy",
+      "say": "Highway",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Sq",
+      "say": "Square",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ter",
+      "say": "Terrace",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Cir",
+      "say": "Circle",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Fwy",
+      "say": "Freeway",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Expy",
+      "say": "Expressway",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Trl",
+      "say": "Trail",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Aly",
+      "say": "Alley",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Plz",
+      "say": "Plaza",
+      "reviewed_by_native": false
+    }
+  ],
+  "directions": [
+    {
+      "written": "N",
+      "say": "North",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "S",
+      "say": "South",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "E",
+      "say": "East",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "W",
+      "say": "West",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NE",
+      "say": "Northeast",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "NW",
+      "say": "Northwest",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SE",
+      "say": "Southeast",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "SW",
+      "say": "Southwest",
+      "reviewed_by_native": false
+    }
+  ],
+  "before_number": [
+    {
+      "written": "No.",
+      "say": "number",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Prop.",
+      "say": "Proposition",
+      "note": "a ballot measure: 'Prop. 22' (2026-11-20)",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "no.",
+      "say": "number",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Nos.",
+      "say": "numbers",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "#",
+      "say": "number",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "p.",
+      "say": "page",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "pp.",
+      "say": "pages",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ch.",
+      "say": "chapter",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ch.",
+      "say": "chapter",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "vol.",
+      "say": "volume",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Vol.",
+      "say": "volume",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "fig.",
+      "say": "figure",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Fig.",
+      "say": "figure",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "sec.",
+      "say": "section",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Sec.",
+      "say": "section",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "§",
+      "say": "section",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "§§",
+      "say": "sections",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "art.",
+      "say": "article",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Art.",
+      "say": "article",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "para.",
+      "say": "paragraph",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ext.",
+      "say": "extension",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ext.",
+      "say": "extension",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Apt.",
+      "say": "Apartment",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Apt",
+      "say": "Apartment",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ste.",
+      "say": "Suite",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Bldg.",
+      "say": "Building",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ep.",
+      "say": "Episode",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ep.",
+      "say": "episode",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Rte.",
+      "say": "Route",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Rte",
+      "say": "Route",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Hwy.",
+      "say": "Highway",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Hwy",
+      "say": "Highway",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Exit",
+      "say": "Exit",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ver.",
+      "say": "version",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "v.",
+      "say": "version",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Gr.",
+      "say": "Grade",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Pg.",
+      "say": "Page",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "pg.",
+      "say": "page",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Rm",
+      "say": "Room",
+      "reviewed_by_native": false
+    }
+  ],
+  "abbreviations": [
+    {
+      "written": "vs.",
+      "say": "versus",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "vs",
+      "say": "versus",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "etc.",
+      "say": "et cetera",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "e.g.",
+      "say": "for example",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "i.e.",
+      "say": "that is",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "a.k.a.",
+      "say": "also known as",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "aka",
+      "say": "also known as",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "approx.",
+      "say": "approximately",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "cf.",
+      "say": "compare",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Jr.",
+      "say": "Junior",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Sr.",
+      "say": "Senior",
+      "note": "'Sister' before a given name with no name before it (words._context_free, 2026-11-20, the lexicon audit)",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Inc.",
+      "say": "Incorporated",
+      "alternatives": [
+        "Inc"
+      ],
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Corp.",
+      "say": "Corporation",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ltd.",
+      "say": "Limited",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Co.",
+      "say": "Company",
+      "note": "'County' before a county office word (words._context_free, 2026-11-20, the lexicon audit)",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "incl.",
+      "say": "including",
+      "note": "'included' after a form of 'be' (words._context_free, 2026-11-20)",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "neg.",
+      "say": "negative",
+      "note": "a test result: 'came back neg.' (2026-11-20)",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Bros.",
+      "say": "Brothers",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Dept.",
+      "say": "Department",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "dept.",
+      "say": "department",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "est.",
+      "say": "estimated",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Est.",
+      "say": "Established",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "min.",
+      "say": "minimum",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "max.",
+      "say": "maximum",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "avg.",
+      "say": "average",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "govt.",
+      "say": "government",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Govt.",
+      "say": "Government",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "intl.",
+      "say": "international",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Intl.",
+      "say": "International",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "misc.",
+      "say": "miscellaneous",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "qty.",
+      "say": "quantity",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Univ.",
+      "say": "University",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Assn.",
+      "say": "Association",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Mfg.",
+      "say": "Manufacturing",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Natl.",
+      "say": "National",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Div.",
+      "say": "Division",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Mon.",
+      "say": "Monday",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Tue.",
+      "say": "Tuesday",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Tues.",
+      "say": "Tuesday",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Wed.",
+      "say": "Wednesday",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Thu.",
+      "say": "Thursday",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Thur.",
+      "say": "Thursday",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Thurs.",
+      "say": "Thursday",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Fri.",
+      "say": "Friday",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Sat.",
+      "say": "Saturday",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Sun.",
+      "say": "Sunday",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Jan.",
+      "say": "January",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Feb.",
+      "say": "February",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Mar.",
+      "say": "March",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Apr.",
+      "say": "April",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Jun.",
+      "say": "June",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Jul.",
+      "say": "July",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Aug.",
+      "say": "August",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Sep.",
+      "say": "September",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Sept.",
+      "say": "September",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Oct.",
+      "say": "October",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Nov.",
+      "say": "November",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Dec.",
+      "say": "December",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Mr.",
+      "say": "Mister",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Mrs.",
+      "say": "Missus",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Pls",
+      "say": "Please",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "pls",
+      "say": "please",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "plz",
+      "say": "please",
+      "note": "the chat word; 'Plz.' after a name is Plaza (street_types)",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "msg",
+      "say": "message",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "msgs",
+      "say": "messages",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ATTN",
+      "say": "Attention",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Attn",
+      "say": "Attention",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "approx",
+      "say": "approximately",
+      "note": "without its full stop; 'approximate' before a noun, as 'approx.'",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ins.",
+      "say": "insurance",
+      "note": "'inches' after a number",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Pub. L.",
+      "say": "Public Law",
+      "reviewed_by_native": false
+    }
+  ],
+  "keys": [
+    {
+      "written": "Ctrl",
+      "say": "Control",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Cmd",
+      "say": "Command",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Alt",
+      "say": "Alt",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Opt",
+      "say": "Option",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Option",
+      "say": "Option",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Shift",
+      "say": "Shift",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Esc",
+      "say": "Escape",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Del",
+      "say": "Delete",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Tab",
+      "say": "Tab",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Enter",
+      "say": "Enter",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Return",
+      "say": "Return",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Fn",
+      "say": "Function",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Win",
+      "say": "Windows",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PgUp",
+      "say": "Page Up",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PgDn",
+      "say": "Page Down",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Space",
+      "say": "Space",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Backspace",
+      "say": "Backspace",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Ins",
+      "say": "Insert",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PrtSc",
+      "say": "Print Screen",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Command",
+      "say": "Command",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Control",
+      "say": "Control",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Super",
+      "say": "Super",
+      "reviewed_by_native": false
+    }
+  ],
+  "units": [
+    {
+      "written": "mm",
+      "singular": "millimeter",
+      "plural": "millimeters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "cm",
+      "singular": "centimeter",
+      "plural": "centimeters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "m",
+      "singular": "meter",
+      "plural": "meters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "km",
+      "singular": "kilometer",
+      "plural": "kilometers",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "µm",
+      "singular": "micrometer",
+      "plural": "micrometers",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "μm",
+      "singular": "micrometer",
+      "plural": "micrometers",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "nm",
+      "singular": "nanometer",
+      "plural": "nanometers",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "in.",
+      "singular": "inch",
+      "plural": "inches",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ft",
+      "singular": "foot",
+      "plural": "feet",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ft.",
+      "singular": "foot",
+      "plural": "feet",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "yd",
+      "singular": "yard",
+      "plural": "yards",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "yds",
+      "singular": "yard",
+      "plural": "yards",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mi",
+      "singular": "mile",
+      "plural": "miles",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "m²",
+      "singular": "square meter",
+      "plural": "square meters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "km²",
+      "singular": "square kilometer",
+      "plural": "square kilometers",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "cm²",
+      "singular": "square centimeter",
+      "plural": "square centimeters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ft²",
+      "singular": "square foot",
+      "plural": "square feet",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "sq ft",
+      "singular": "square foot",
+      "plural": "square feet",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "sq. ft.",
+      "singular": "square foot",
+      "plural": "square feet",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ha",
+      "singular": "hectare",
+      "plural": "hectares",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "m³",
+      "singular": "cubic meter",
+      "plural": "cubic meters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "cm³",
+      "singular": "cubic centimeter",
+      "plural": "cubic centimeters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ft³",
+      "singular": "cubic foot",
+      "plural": "cubic feet",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "cc",
+      "singular": "cubic centimeter",
+      "plural": "cubic centimeters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mL",
+      "singular": "milliliter",
+      "plural": "milliliters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ml",
+      "singular": "milliliter",
+      "plural": "milliliters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "L",
+      "singular": "liter",
+      "plural": "liters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "l",
+      "singular": "liter",
+      "plural": "liters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "dL",
+      "singular": "deciliter",
+      "plural": "deciliters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "gal",
+      "singular": "gallon",
+      "plural": "gallons",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "gal.",
+      "singular": "gallon",
+      "plural": "gallons",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "qt",
+      "singular": "quart",
+      "plural": "quarts",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "qt.",
+      "singular": "quart",
+      "plural": "quarts",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "fl oz",
+      "singular": "fluid ounce",
+      "plural": "fluid ounces",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "tsp",
+      "singular": "teaspoon",
+      "plural": "teaspoons",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "tsp.",
+      "singular": "teaspoon",
+      "plural": "teaspoons",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "tbsp",
+      "singular": "tablespoon",
+      "plural": "tablespoons",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "tbsp.",
+      "singular": "tablespoon",
+      "plural": "tablespoons",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Tbsp",
+      "singular": "tablespoon",
+      "plural": "tablespoons",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mg",
+      "singular": "milligram",
+      "plural": "milligrams",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "g",
+      "singular": "gram",
+      "plural": "grams",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kg",
+      "singular": "kilogram",
+      "plural": "kilograms",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "µg",
+      "singular": "microgram",
+      "plural": "micrograms",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "μg",
+      "singular": "microgram",
+      "plural": "micrograms",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mcg",
+      "singular": "microgram",
+      "plural": "micrograms",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "lb",
+      "singular": "pound",
+      "plural": "pounds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "lbs",
+      "singular": "pound",
+      "plural": "pounds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "lb.",
+      "singular": "pound",
+      "plural": "pounds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "lbs.",
+      "singular": "pound",
+      "plural": "pounds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "oz",
+      "singular": "ounce",
+      "plural": "ounces",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "oz.",
+      "singular": "ounce",
+      "plural": "ounces",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ms",
+      "singular": "millisecond",
+      "plural": "milliseconds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "µs",
+      "singular": "microsecond",
+      "plural": "microseconds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "μs",
+      "singular": "microsecond",
+      "plural": "microseconds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ns",
+      "singular": "nanosecond",
+      "plural": "nanoseconds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "s",
+      "singular": "second",
+      "plural": "seconds",
+      "note": "bare second unit; guarded against glued integer plurals/decades (1990s, 100s, 5s) in quantities.units",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "sec",
+      "singular": "second",
+      "plural": "seconds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "secs",
+      "singular": "second",
+      "plural": "seconds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "sec.",
+      "singular": "second",
+      "plural": "seconds",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "min",
+      "singular": "minute",
+      "plural": "minutes",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mins",
+      "singular": "minute",
+      "plural": "minutes",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "min.",
+      "singular": "minute",
+      "plural": "minutes",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "h",
+      "singular": "hour",
+      "plural": "hours",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "hr",
+      "singular": "hour",
+      "plural": "hours",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "hrs",
+      "singular": "hour",
+      "plural": "hours",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "hr.",
+      "singular": "hour",
+      "plural": "hours",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "hrs.",
+      "singular": "hour",
+      "plural": "hours",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "wk",
+      "singular": "week",
+      "plural": "weeks",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "wks",
+      "singular": "week",
+      "plural": "weeks",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mo",
+      "singular": "month",
+      "plural": "months",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mos",
+      "singular": "month",
+      "plural": "months",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "yr",
+      "singular": "year",
+      "plural": "years",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "yrs",
+      "singular": "year",
+      "plural": "years",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "km/h",
+      "singular": "kilometer per hour",
+      "plural": "kilometers per hour",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kph",
+      "singular": "kilometer per hour",
+      "plural": "kilometers per hour",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mph",
+      "singular": "mile per hour",
+      "plural": "miles per hour",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "m/s",
+      "singular": "meter per second",
+      "plural": "meters per second",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ft/s",
+      "singular": "foot per second",
+      "plural": "feet per second",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Mbps",
+      "singular": "megabit per second",
+      "plural": "megabits per second",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Gbps",
+      "singular": "gigabit per second",
+      "plural": "gigabits per second",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Kbps",
+      "singular": "kilobit per second",
+      "plural": "kilobits per second",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kbps",
+      "singular": "kilobit per second",
+      "plural": "kilobits per second",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MB/s",
+      "singular": "megabyte per second",
+      "plural": "megabytes per second",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "fps",
+      "singular": "frame per second",
+      "plural": "frames per second",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "rpm",
+      "singular": "revolution per minute",
+      "plural": "revolutions per minute",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "RPM",
+      "singular": "R P M",
+      "plural": "R P M",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "KB",
+      "singular": "kilobyte",
+      "plural": "kilobytes",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kB",
+      "singular": "kilobyte",
+      "plural": "kilobytes",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MB",
+      "singular": "megabyte",
+      "plural": "megabytes",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GB",
+      "singular": "gigabyte",
+      "plural": "gigabytes",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "TB",
+      "singular": "terabyte",
+      "plural": "terabytes",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "PB",
+      "singular": "petabyte",
+      "plural": "petabytes",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Hz",
+      "singular": "hertz",
+      "plural": "hertz",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kHz",
+      "singular": "kilohertz",
+      "plural": "kilohertz",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MHz",
+      "singular": "megahertz",
+      "plural": "megahertz",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GHz",
+      "singular": "gigahertz",
+      "plural": "gigahertz",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "W",
+      "singular": "watt",
+      "plural": "watts",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kW",
+      "singular": "kilowatt",
+      "plural": "kilowatts",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "MW",
+      "singular": "megawatt",
+      "plural": "megawatts",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "GW",
+      "singular": "gigawatt",
+      "plural": "gigawatts",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kWh",
+      "singular": "kilowatt hour",
+      "plural": "kilowatt hours",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "Wh",
+      "singular": "watt hour",
+      "plural": "watt hours",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mAh",
+      "singular": "milliamp hour",
+      "plural": "milliamp hours",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "V",
+      "singular": "volt",
+      "plural": "volts",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mV",
+      "singular": "millivolt",
+      "plural": "millivolts",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kV",
+      "singular": "kilovolt",
+      "plural": "kilovolts",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mA",
+      "singular": "milliamp",
+      "plural": "milliamps",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kJ",
+      "singular": "kilojoule",
+      "plural": "kilojoules",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "cal",
+      "singular": "calorie",
+      "plural": "calories",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kcal",
+      "singular": "kilocalorie",
+      "plural": "kilocalories",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "hp",
+      "singular": "horsepower",
+      "plural": "horsepower",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "psi",
+      "singular": "P S I",
+      "plural": "P S I",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mmHg",
+      "singular": "millimeter of mercury",
+      "plural": "millimeters of mercury",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "kPa",
+      "singular": "kilopascal",
+      "plural": "kilopascals",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "dB",
+      "singular": "decibel",
+      "plural": "decibels",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "pts",
+      "singular": "point",
+      "plural": "points",
+      "note": "after a number; 'patients' is never read from it (2026-11-20, the third review)",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ppm",
+      "singular": "part per million",
+      "plural": "parts per million",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ppb",
+      "singular": "part per billion",
+      "plural": "parts per billion",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "bpm",
+      "singular": "beat per minute",
+      "plural": "beats per minute",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mpg",
+      "singular": "mile per gallon",
+      "plural": "miles per gallon",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mg/dL",
+      "singular": "milligram per deciliter",
+      "plural": "milligrams per deciliter",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "°F",
+      "singular": "degree Fahrenheit",
+      "plural": "degrees Fahrenheit",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "°C",
+      "singular": "degree Celsius",
+      "plural": "degrees Celsius",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "°",
+      "singular": "degree",
+      "plural": "degrees",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "‰",
+      "singular": "per mille",
+      "plural": "per mille",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "c.",
+      "singular": "cup",
+      "plural": "cups",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "gtt",
+      "singular": "drop",
+      "plural": "drops",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "gtts",
+      "singular": "drop",
+      "plural": "drops",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ozs",
+      "singular": "ounce",
+      "plural": "ounces",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "cl",
+      "singular": "centiliter",
+      "plural": "centiliters",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ozs.",
+      "singular": "ounce",
+      "plural": "ounces",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "cl.",
+      "singular": "centiliter",
+      "plural": "centiliters",
+      "reviewed_by_native": false
+    }
+  ],
+  "currencies": [
+    {
+      "symbols": [
+        "$"
+      ],
+      "codes": [],
+      "singular": "dollar",
+      "plural": "dollars",
+      "minor_singular": "cent",
+      "minor_plural": "cents",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "US$"
+      ],
+      "codes": [
+        "USD"
+      ],
+      "singular": "U S dollar",
+      "plural": "U S dollars",
+      "minor_singular": "cent",
+      "minor_plural": "cents",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "C$",
+        "CA$"
+      ],
+      "codes": [
+        "CAD"
+      ],
+      "singular": "Canadian dollar",
+      "plural": "Canadian dollars",
+      "minor_singular": "cent",
+      "minor_plural": "cents",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "A$",
+        "AU$"
+      ],
+      "codes": [
+        "AUD"
+      ],
+      "singular": "Australian dollar",
+      "plural": "Australian dollars",
+      "minor_singular": "cent",
+      "minor_plural": "cents",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "NZ$"
+      ],
+      "codes": [
+        "NZD"
+      ],
+      "singular": "New Zealand dollar",
+      "plural": "New Zealand dollars",
+      "minor_singular": "cent",
+      "minor_plural": "cents",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "HK$"
+      ],
+      "codes": [
+        "HKD"
+      ],
+      "singular": "Hong Kong dollar",
+      "plural": "Hong Kong dollars",
+      "minor_singular": "cent",
+      "minor_plural": "cents",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "€"
+      ],
+      "codes": [
+        "EUR"
+      ],
+      "singular": "euro",
+      "plural": "euros",
+      "minor_singular": "cent",
+      "minor_plural": "cents",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "£"
+      ],
+      "codes": [
+        "GBP"
+      ],
+      "singular": "pound",
+      "plural": "pounds",
+      "minor_singular": "penny",
+      "minor_plural": "pence",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "¥"
+      ],
+      "codes": [
+        "JPY"
+      ],
+      "singular": "yen",
+      "plural": "yen",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [],
+      "codes": [
+        "CNY",
+        "RMB"
+      ],
+      "singular": "yuan",
+      "plural": "yuan",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "₹"
+      ],
+      "codes": [
+        "INR"
+      ],
+      "singular": "rupee",
+      "plural": "rupees",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "₩"
+      ],
+      "codes": [
+        "KRW"
+      ],
+      "singular": "won",
+      "plural": "won",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "₱"
+      ],
+      "codes": [
+        "MXN",
+        "PHP"
+      ],
+      "singular": "peso",
+      "plural": "pesos",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [],
+      "codes": [
+        "CHF"
+      ],
+      "singular": "Swiss franc",
+      "plural": "Swiss francs",
+      "reviewed_by_native": false
+    },
+    {
+      "symbols": [
+        "¢"
+      ],
+      "codes": [],
+      "singular": "cent",
+      "plural": "cents",
+      "note": "written after the amount: 99¢",
+      "reviewed_by_native": false
+    }
+  ],
+  "domain_words": [
+    {
+      "written": "www",
+      "say": "W W W",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "io",
+      "say": "I O",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ai",
+      "say": "A I",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "edu",
+      "say": "E D U",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "uk",
+      "say": "U K",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "us",
+      "say": "U S",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "tv",
+      "say": "T V",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "fm",
+      "say": "F M",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "gg",
+      "say": "G G",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "xyz",
+      "say": "X Y Z",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "js",
+      "say": "J S",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ts",
+      "say": "T S",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "py",
+      "say": "P Y",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "md",
+      "say": "M D",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "api",
+      "say": "A P I",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "cdn",
+      "say": "C D N",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ftp",
+      "say": "F T P",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ssh",
+      "say": "S S H",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "pdf",
+      "say": "P D F",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "csv",
+      "say": "C S V",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "txt",
+      "say": "T X T",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "html",
+      "say": "H T M L",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "css",
+      "say": "C S S",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "png",
+      "say": "P N G",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "jpg",
+      "say": "J P G",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "svg",
+      "say": "S V G",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mp3",
+      "say": "M P three",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "mp4",
+      "say": "M P four",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "wav",
+      "say": "wave",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "docx",
+      "say": "doc X",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "xlsx",
+      "say": "X L S X",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "pptx",
+      "say": "P P T X",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "exe",
+      "say": "E X E",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "sh",
+      "say": "S H",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ini",
+      "say": "I N I",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "toml",
+      "say": "toml",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "yaml",
+      "say": "YAML",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "yml",
+      "say": "Y M L",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "json",
+      "say": "JSON",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "sql",
+      "say": "S Q L",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "db",
+      "say": "D B",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "rb",
+      "say": "R B",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "rs",
+      "say": "R S",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "cpp",
+      "say": "C P P",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "ipynb",
+      "say": "I P Y N B",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "gz",
+      "say": "G Z",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "tar",
+      "say": "tar",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "zip",
+      "say": "zip",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "env",
+      "say": "env",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "gitignore",
+      "say": "gitignore",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "bashrc",
+      "say": "bash R C",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "zshrc",
+      "say": "Z S H R C",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "usr",
+      "say": "U S R",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "etc",
+      "say": "E T C",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "bin",
+      "say": "bin",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "var",
+      "say": "var",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "tmp",
+      "say": "temp",
+      "reviewed_by_native": false
+    },
+    {
+      "written": "src",
+      "say": "source",
+      "reviewed_by_native": false
+    }
+  ]
+}
