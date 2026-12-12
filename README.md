@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.08475">Paper</a> &nbsp;|&nbsp;
+  <a href="#cite-spero-1">BibTeX</a> &nbsp;|&nbsp;
   <a href="https://huggingface.co/cloud0day3/spero-1">Hugging Face Weights</a> &nbsp;|&nbsp;
   <a href="https://spero.audio">Playground &amp; API</a> &nbsp;|&nbsp;
   <a href="#1-quickstart">Quickstart</a> &nbsp;|&nbsp;
@@ -251,11 +253,23 @@ ruff check  # lint
 
 **License:** **Apache-2.0** ([`LICENSE`](./LICENSE), [`NOTICE`](./NOTICE)). Weights live on Hugging Face at [`cloud0day3/spero-1`](https://huggingface.co/cloud0day3/spero-1); training code and training audio are not released.
 
+### Cite Spero-1
+
+[Paper](https://arxiv.org/abs/2612.08475) · [Research page](https://spero.audio/research/spero-1) · [Download BibTeX](https://spero.audio/research/spero-1/citation.bib)
+
+The original public [inference code](https://github.com/0daycloud/spero-1/tree/49bab8e6a58e1cbc6d2b95ee8f1695563ec81cb7)
+and [model files](https://huggingface.co/cloud0day3/spero-1/tree/3c4be12904574d401da66b390db6e621a98b35f6)
+are pinned separately. To check the detector result in §4.2, [recalculate the share of flagged hours](https://huggingface.co/datasets/cloud0day3/emilia-yodas-tts-contamination#reproduce).
+
 ```bibtex
-@misc{spero1_2026,
-  title  = {Spero-1: Open-Weight English Text-to-Speech},
-  author = {Saygili, Sezgin and PatientDesk AI},
-  year   = {2026},
-  url    = {https://github.com/0daycloud/spero-1}
+@misc{saygili2026spero1,
+  title = {{Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving}},
+  author = {Sezgin Saygili and Emre Kaplaner and Oncel Ozgul and Fikri San Koktas},
+  year = {2026},
+  eprint = {2612.08475},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.SD},
+  doi = {10.48550/arXiv.2612.08475},
+  url = {https://arxiv.org/abs/2612.08475}
 }
 ```

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Please cite the paper for the method and identify the software version used.
+type: software
+title: Spero-1
+authors:
+- given-names: Sezgin
+  family-names: Saygili
+- name: PatientDesk AI
+url: https://huggingface.co/cloud0day3/spero-1
+version: 1.0.0
+repository-code: https://github.com/0daycloud/spero-1
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: 'Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving'
+  authors:
+  - given-names: Sezgin
+    family-names: Saygili
+  - given-names: Emre
+    family-names: Kaplaner
+  - given-names: Oncel
+    family-names: Ozgul
+  - given-names: Fikri San
+    family-names: Koktas
+  journal: arXiv
+  year: 2026
+  doi: 10.48550/arXiv.2612.08475
+  url: https://arxiv.org/abs/2612.08475

@@ -46,6 +46,7 @@ dev = [
 Homepage = "https://spero.audio"
 Repository = "https://github.com/0daycloud/spero-1"
 Weights = "https://huggingface.co/cloud0day3/spero-1"
+Paper = "https://arxiv.org/abs/2612.08475"
 
 [project.scripts]
 spero-tts = "spero_tts.cli:main"
